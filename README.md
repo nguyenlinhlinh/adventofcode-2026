@@ -1,5 +1,12 @@
 # adventofcode-2026
 
+## Day 3
+**Problem:** Given a grid each cell is marked with # for tree and . for empty
+- Part 1: find all the squares formed by trees.
+- Part 2: find all the squares and rotated squares formed by trees.
+
+**Solution part 1:** iterate through rows between 1 to the length of the matrix and for each cell marked with # iterate rows and cols in range of the maximum side length a square can possibly have with that cell as the bottom right of the square. If there is any left, diagonal and right cell that can form a square then count it as 1 square.
+**Solution part 2:** Same here except a small change for find the rotated squares. The difficult part is to figure out how to calculate the positions of left, top, right cells based on the bottom cell position and the row and cols distance from the bottom cell to the left cell.
 ## Day 4
 **Problem:** Given a list of strings
 - Part 1: find the shortest repeatable substring for each string.
